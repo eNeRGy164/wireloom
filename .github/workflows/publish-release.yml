@@ -192,7 +192,7 @@ jobs:
           sha256sum ./*.nupkg > SHA256SUMS
 
       - name: Generate SBOM
-        uses: anchore/sbom-action@v0.24.3
+        uses: anchore/sbom-action@v0.24.4
         with:
           path: ${{ env.ARTIFACTS_DIR }}
           format: cyclonedx-json
