@@ -87,7 +87,7 @@ jobs:
           persist-credentials: false
 
       - name: Set up pinned Node
-        uses: actions/setup-node@v7.1.0
+        uses: actions/setup-node@v7.2.0
         with:
           node-version-file: playground/.node-version
 
@@ -187,7 +187,7 @@ jobs:
           persist-credentials: false
 
       - name: Set up pinned Node
-        uses: actions/setup-node@v7.1.0
+        uses: actions/setup-node@v7.2.0
         with:
           node-version-file: playground/.node-version
           cache: npm
